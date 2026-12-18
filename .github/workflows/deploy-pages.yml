@@ -36,7 +36,7 @@ jobs:
       - name: Set up Node.js for local checks and file copying
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
-          node-version: '24.22.1'
+          node-version: '24.24.0'
           package-manager-cache: false
 
       # Only Node.js built-ins are used; npm install / npm ci is not needed.
